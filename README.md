@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/과목-%EB%B3%91%EB%A6%AC%ED%95%99-FADADD?style=for-the-badge&labelColor=FDE2E4" />
-  <img src="https://img.shields.io/badge/파일-34개-E2ECE9?style=for-the-badge&labelColor=BEE1E6" />
+  <img src="https://img.shields.io/badge/파일-53개-E2ECE9?style=for-the-badge&labelColor=BEE1E6" />
 </p>
 
 ---
